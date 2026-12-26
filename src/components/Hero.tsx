@@ -1,4 +1,4 @@
-import { links, profile } from "../data/portfolio";
+import { avatar, links, profile } from "../data/portfolio";
 
 export function Hero() {
   return (
@@ -7,9 +7,11 @@ export function Hero() {
         <div className="hero-section-profile">
           <div className="hero-section-avatar-wrapper">
             <div className="hero-section-avatar">
-              <div className="avatar-placeholder" aria-label="Profile photo">
-                <span>{profile.initials}</span>
-              </div>
+              <img
+                className="avatar-img"
+                src={avatar}
+                alt={`${profile.name} — ${profile.role}`}
+              />
             </div>
           </div>
 

@@ -4,16 +4,20 @@ import { SectionTitle } from "./SectionTitle";
 function ProjectBanner({ project }: { project: Project }) {
   return (
     <div className="banner">
-      <div className="project-banner-art" aria-hidden="true">
-        <span className="project-banner-mono">
-          {project.name
-            .split(" ")
-            .slice(0, 2)
-            .map((w) => w[0])
-            .join("")}
-        </span>
-        <span className="project-banner-grid" />
-      </div>
+      {project.image ? (
+        <img className="banner-img" src={project.image} alt="" aria-hidden="true" />
+      ) : (
+        <div className="project-banner-art" aria-hidden="true">
+          <span className="project-banner-mono">
+            {project.name
+              .split(" ")
+              .slice(0, 2)
+              .map((w) => w[0])
+              .join("")}
+          </span>
+          <span className="project-banner-grid" />
+        </div>
+      )}
       {project.badge && (
         <div className="stats-badge">
           <span className="stats-text">{project.badge}</span>

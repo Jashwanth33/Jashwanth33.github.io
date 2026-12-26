@@ -2,6 +2,13 @@
 // Portfolio content — edit this file to update the whole site.
 // ---------------------------------------------------------------------------
 
+import avatarImg from "../assets/avatar.svg";
+import gradingImg from "../assets/project-grading.svg";
+import cropImg from "../assets/project-crop.svg";
+import govguardImg from "../assets/project-govguard.svg";
+
+export const avatar = avatarImg;
+
 export const profile = {
   name: "Ponnapati Madhu Jashwanth",
   initials: "MJ",
@@ -81,6 +88,7 @@ export interface Project {
   demo?: string;
   paper?: boolean;
   badge?: string;
+  image?: string;
 }
 
 export const projects: Project[] = [
@@ -93,6 +101,7 @@ export const projects: Project[] = [
     tech: ["FastAPI", "React", "Scikit-learn", "LightGBM", "XGBoost", "TF-IDF + Naive Bayes", "SHAP", "SMOTE"],
     github: "https://github.com/Jashwanth33/grading-pipeline",
     badge: "8 models",
+    image: gradingImg,
   },
   {
     name: "Efficient Crop Recommendation System Using ML",
@@ -103,6 +112,7 @@ export const projects: Project[] = [
     tech: ["Python", "Random Forest", "Flask REST API", "Confusion Matrix", "Precision-Recall / F1"],
     paper: true,
     badge: "92% accuracy",
+    image: cropImg,
   },
   {
     name: "AI-GovGuard: AI Governance Risk Assessment Platform",
@@ -113,6 +123,7 @@ export const projects: Project[] = [
     tech: ["React", "FastAPI", "SQLite", "LLM Intelligence Layer", "Rules Engine", "REST API"],
     github: "https://github.com/Jashwanth33",
     badge: "10 dimensions",
+    image: govguardImg,
   },
 ];
 

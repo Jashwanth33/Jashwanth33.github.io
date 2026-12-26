@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14171a"/>
+      <stop offset="55%" stop-color="#0e1012"/>
+      <stop offset="100%" stop-color="#12201a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 80h640M0 160h640M0 240h640M0 320h640M0 400h640M80 0v480M160 0v480M240 0v480M320 0v480M400 0v480M480 0v480M560 0v480"/>
+  </g>
+
+  <!-- left panel: code with grading checkmarks -->
+  <rect x="40" y="50" width="250" height="220" rx="10" fill="#16191c" stroke="#2a2e31" stroke-width="2"/>
+  <circle cx="62" cy="72" r="5" fill="#ff5f57"/>
+  <circle cx="80" cy="72" r="5" fill="#febc2e"/>
+  <circle cx="98" cy="72" r="5" fill="#28c840"/>
+  <g stroke-width="6" stroke-linecap="round">
+    <path d="M60 105h120" stroke="#3a4046"/>
+    <path d="M60 127h90" stroke="#2f6fed"/>
+    <path d="M60 149h140" stroke="#3a4046"/>
+    <path d="M60 171h70" stroke="#8b5cf6"/>
+    <path d="M60 193h110" stroke="#3a4046"/>
+    <path d="M60 215h80" stroke="#2f6fed"/>
+    <path d="M60 237h100" stroke="#3a4046"/>
+  </g>
+  <!-- green checkmarks -->
+  <g stroke="#02ff67" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M245 103l7 7 13-15"/>
+    <path d="M245 147l7 7 13-15"/>
+    <path d="M245 211l7 7 13-15"/>
+  </g>
+  <g stroke="#f59e0b" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M252 169v14M252 191v2"/>
+  </g>
+
+  <!-- right top: score bars -->
+  <rect x="330" y="50" width="270" height="130" rx="10" fill="#16191c" stroke="#2a2e31" stroke-width="2"/>
+  <text x="350" y="80" font-family="monospace" font-size="14" fill="#8a9199">SCORES</text>
+  <g>
+    <rect x="350" y="94" width="230" height="12" rx="6" fill="#23282c"/>
+    <rect x="350" y="94" width="205" height="12" rx="6" fill="#02ff67"/>
+    <rect x="350" y="118" width="230" height="12" rx="6" fill="#23282c"/>
+    <rect x="350" y="118" width="160" height="12" rx="6" fill="#2f6fed"/>
+    <rect x="350" y="142" width="230" height="12" rx="6" fill="#23282c"/>
+    <rect x="350" y="142" width="185" height="12" rx="6" fill="#8b5cf6"/>
+  </g>
+
+  <!-- right bottom: doubt routing flow -->
+  <rect x="330" y="210" width="270" height="220" rx="10" fill="#16191c" stroke="#2a2e31" stroke-width="2"/>
+  <text x="350" y="240" font-family="monospace" font-size="14" fill="#8a9199">TRIAGE</text>
+
+  <rect x="350" y="256" width="90" height="34" rx="8" fill="#1f2529" stroke="#3a4046" stroke-width="2"/>
+  <text x="395" y="278" font-family="sans-serif" font-size="13" fill="#d4d8db" text-anchor="middle">doubt</text>
+
+  <path d="M440 273h40" stroke="#555f66" stroke-width="3" stroke-linecap="round"/>
+  <path d="M475 267l8 6-8 6" fill="none" stroke="#555f66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="484" y="256" width="96" height="34" rx="8" fill="#09211437" stroke="#02ff67" stroke-width="2"/>
+  <text x="532" y="278" font-family="sans-serif" font-size="13" fill="#02ff67" text-anchor="middle">LLM route</text>
+
+  <path d="M532 290v22" stroke="#555f66" stroke-width="3" stroke-linecap="round"/>
+  <path d="M526 308l6 8 6-8" fill="none" stroke="#555f66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="360" y="320" width="80" height="30" rx="8" fill="#1f2529" stroke="#3a4046" stroke-width="2"/>
+  <text x="400" y="340" font-family="sans-serif" font-size="12" fill="#9aa2a9" text-anchor="middle">auto</text>
+  <rect x="470" y="320" width="110" height="30" rx="8" fill="#1f2529" stroke="#f59e0b" stroke-width="2"/>
+  <text x="525" y="340" font-family="sans-serif" font-size="12" fill="#f59e0b" text-anchor="middle">human</text>
+
+  <!-- audit stamp -->
+  <circle cx="400" cy="392" r="26" fill="none" stroke="#02ff67" stroke-width="3" opacity="0.7"/>
+  <path d="M388 392l8 8 16-17" fill="none" stroke="#02ff67" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- accent glow -->
+  <circle cx="620" cy="60" r="90" fill="#02ff67" opacity="0.05"/>
+</svg>

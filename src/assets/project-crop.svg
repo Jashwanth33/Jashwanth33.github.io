@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#12161a"/>
+      <stop offset="60%" stop-color="#0e1012"/>
+      <stop offset="100%" stop-color="#13231a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 80h640M0 160h640M0 240h640M0 320h640M0 400h640M80 0v480M160 0v480M240 0v480M320 0v480M400 0v480M480 0v480M560 0v480"/>
+  </g>
+
+  <!-- farm field rows, perspective -->
+  <g>
+    <path d="M40 430 L200 250 L240 250 L120 430 Z" fill="#123321"/>
+    <path d="M140 430 L260 250 L300 250 L220 430 Z" fill="#16402a"/>
+    <path d="M250 430 L320 250 L360 250 L330 430 Z" fill="#123321"/>
+    <path d="M360 430 L380 250 L420 250 L440 430 Z" fill="#16402a"/>
+    <path d="M460 430 L440 250 L480 250 L540 430 Z" fill="#123321"/>
+    <path d="M550 430 L500 250 L540 250 L620 430 Z" fill="#16402a"/>
+  </g>
+  <!-- field row highlights -->
+  <g stroke="#02ff67" stroke-opacity="0.35" stroke-width="3">
+    <path d="M80 430 L220 250"/>
+    <path d="M180 430 L280 250"/>
+    <path d="M300 430 L340 250"/>
+    <path d="M400 430 L400 250"/>
+    <path d="M500 430 L460 250"/>
+    <path d="M585 430 L520 250"/>
+  </g>
+
+  <!-- horizon -->
+  <path d="M0 250h640" stroke="#2a2e31" stroke-width="2"/>
+
+  <!-- sun / data node -->
+  <circle cx="540" cy="110" r="42" fill="#02ff67" opacity="0.12"/>
+  <circle cx="540" cy="110" r="26" fill="#02ff67" opacity="0.25"/>
+  <circle cx="540" cy="110" r="14" fill="#02ff67"/>
+
+  <!-- IoT sensor markers -->
+  <g>
+    <path d="M140 330v-56" stroke="#8a9199" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="140" cy="266" r="9" fill="#f59e0b"/>
+    <circle cx="140" cy="266" r="16" fill="none" stroke="#f59e0b" stroke-width="2" opacity="0.5"/>
+    <path d="M128 250q12-14 24 0" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M120 240q20-22 40 0" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <g>
+    <path d="M420 350v-52" stroke="#8a9199" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="420" cy="290" r="9" fill="#2f6fed"/>
+    <circle cx="420" cy="290" r="16" fill="none" stroke="#2f6fed" stroke-width="2" opacity="0.5"/>
+    <path d="M408 274q12-14 24 0" fill="none" stroke="#2f6fed" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M400 264q20-22 40 0" fill="none" stroke="#2f6fed" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  </g>
+
+  <!-- leaf -->
+  <g transform="translate(78 90)">
+    <path d="M0 44C0 18 18 0 44 0c0 26-18 44-44 44Z" fill="#02ff67" opacity="0.85"/>
+    <path d="M4 40C14 26 26 14 40 6" stroke="#0b0d0e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- floating decision tree -->
+  <g transform="translate(300 60)">
+    <rect x="-56" y="-14" width="70" height="28" rx="7" fill="#16191c" stroke="#3a4046" stroke-width="2"/>
+    <text x="-21" y="6" font-family="monospace" font-size="13" fill="#d4d8db" text-anchor="middle">soil?</text>
+    <path d="M-40 16v26M-40 42h-36M-40 42h34" stroke="#555f66" stroke-width="2.5" fill="none"/>
+    <rect x="-118" y="42" width="64" height="26" rx="7" fill="#09211437" stroke="#02ff67" stroke-width="2"/>
+    <text x="-86" y="60" font-family="monospace" font-size="12" fill="#02ff67" text-anchor="middle">rice</text>
+    <rect x="-6" y="42" width="70" height="26" rx="7" fill="#16191c" stroke="#3a4046" stroke-width="2"/>
+    <text x="29" y="60" font-family="monospace" font-size="12" fill="#9aa2a9" text-anchor="middle">wheat</text>
+  </g>
+
+  <!-- accuracy chip -->
+  <g transform="translate(468 176)">
+    <rect width="120" height="36" rx="8" fill="#16191c" stroke="#02ff67" stroke-width="2"/>
+    <text x="60" y="24" font-family="monospace" font-size="16" font-weight="bold" fill="#02ff67" text-anchor="middle">92% acc</text>
+  </g>
+</svg>
